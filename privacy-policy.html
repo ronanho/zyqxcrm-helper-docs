@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐私政策 / Privacy Policy · ZYQXCRM兼容助手</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 48px;
+      font: 15px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #1f2329;
+      background: #f5f7fb;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e3e8f0;
+      border-radius: 14px;
+      padding: 32px 36px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #e6ebf2;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      color: #111827;
+    }
+    .meta {
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 4px;
+    }
+    .lang-links a {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #eef4fe;
+      color: #1558b0;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      margin-left: 6px;
+    }
+    .lang-links a:hover { background: #dce9fd; }
+    h2 {
+      font-size: 18px;
+      color: #143a7b;
+      margin: 26px 0 10px;
+      padding-left: 10px;
+      border-left: 4px solid #1a65e0;
+    }
+    h3 {
+      font-size: 15.5px;
+      color: #1f2937;
+      margin: 18px 0 6px;
+    }
+    p, li { color: #334155; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: #f1f5f9;
+      padding: 1px 6px;
+      border-radius: 4px;
+      color: #0f172a;
+    }
+    .highlight {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: #0c4a6e;
+    }
+    hr {
+      border: 0;
+      border-top: 1px dashed #d8e0eb;
+      margin: 34px 0;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #e6ebf2;
+      text-align: center;
+      font-size: 12.5px;
+      color: #64748b;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top">
+      <div>
+        <h1>ZYQXCRM兼容助手 · 隐私政策 / Privacy Policy</h1>
+        <div class="meta">生效日期 / Effective Date: 2026-12-08 · 维护方：中一数据中心</div>
+      </div>
+      <div class="lang-links">
+        <a href="#zh">简体中文</a>
+        <a href="#en">English</a>
+      </div>
+    </div>
+
+    <section id="zh">
+      <h2>中文版隐私政策</h2>
+      <div class="highlight">
+        <strong>核心承诺：</strong>「ZYQXCRM兼容助手」是一款纯本地运行的企业 Microsoft Dynamics CRM 4.0 浏览器兼容扩展。本扩展<strong>不收集、不上传、不向任何第三方发送</strong>您的个人身份信息、业务数据、浏览记录或登录密码。
+      </div>
+
+      <h3>1. 适用范围与运行边界</h3>
+      <p>本扩展仅在扩展配置（<code>manifest.json</code>）所声明的企业内部 Microsoft Dynamics CRM 4.0 站点，以及用户主动在设置页添加并授权的可选 CRM 站点上激活，不会读取或修改任何其他网站的数据。</p>
+
+      <h3>2. 本地存储的数据类型</h3>
+      <ul>
+        <li><strong>扩展偏好设置</strong>：兼容模式开关、User-Agent 预设、调试模式开关、HTTPS 自动转 HTTP 开关及用户自行添加的附加 CRM 地址，均仅保存在本机浏览器 <code>chrome.storage.local</code> 中。</li>
+        <li><strong>可选的登录用户名记忆</strong>：仅在用户主动勾选「记住用户名」时，将用户名文本保存在本机浏览器存储中以便下次登录自动回填；取消勾选或在设置页点击「清除已记住的用户名」即可立即删除。<strong>本扩展绝不存储、缓存、记录或上传任何登录密码</strong>，用户输入的密码仅通过浏览器原生 <code>webRequestAuthProvider</code> 通道提交给目标 CRM 服务器并立即从内存清空。</li>
+        <li><strong>本地诊断日志</strong>：运行过程中收集的兼容运行时错误摘要与未实现接口计数仅暂存于本机浏览器中（最多 2000 条），不会自动上传；仅在用户主动点击「导出诊断日志」时生成本地 JSON 文件交由用户自行决定是否发送给 IT 管理员排查。</li>
+      </ul>
+
+      <h3>3. 数据传输与第三方共享</h3>
+      <ul>
+        <li>本扩展不包含任何远程分析统计脚本、广告 SDK 或第三方遥测上报接口；</li>
+        <li>本扩展不加载任何来自第三方服务器的远程可执行代码；所有兼容逻辑均打包在扩展本地安装包内，仅对授权 CRM 服务器自身返回的历史页面脚本执行兼容转换。</li>
+      </ul>
+
+      <h3>4. 用户控制权</h3>
+      <p>您可以随时在扩展设置页关闭登录用户名记忆、清空已记住的用户名、清空本地诊断日志，或直接卸载扩展以彻底删除本机存储的全部数据。</p>
+    </section>
+
+    <hr />
+
+    <section id="en">
+      <h2>Privacy Policy (English)</h2>
+      <div class="highlight">
+        <strong>Core Commitment:</strong> "ZYQXCRM兼容助手" (ZYQXCRM Compatibility Helper) is a 100% locally executed enterprise browser compatibility extension for on-premise Microsoft Dynamics CRM 4.0. This extension <strong>does not collect, transmit, sell, or share</strong> any personal information, business records, browsing history, or user passwords with the developer or any third party.
+      </div>
+
+      <h3>1. Scope of Operation</h3>
+      <p>The extension activates exclusively on the built-in internal enterprise MSCRM 4.0 hosts declared in the extension manifest (<code>manifest.json</code>) and any additional CRM hosts explicitly added and granted by the user via the Options page. It never accesses or modifies unrelated websites.</p>
+
+      <h3>2. Data Stored Locally on Your Device</h3>
+      <ul>
+        <li><strong>Extension Preferences:</strong> Compatibility toggle, User-Agent preset, HTTPS-to-HTTP downgrade toggle, debug mode flag, and user-configured additional CRM URLs are stored solely in local browser storage (<code>chrome.storage.local</code>).</li>
+        <li><strong>Optional Remembered Username:</strong> Only when the user explicitly keeps "Remember username" checked in the HTTP 401 authentication prompt, the username string is stored locally on the user's browser for convenience. Unchecking the box or clicking "Clear remembered usernames" in Options immediately removes it. <strong>Passwords are never stored, cached, logged, or transmitted anywhere other than directly through the browser's native <code>webRequestAuthProvider</code> authentication callback to the target CRM server</strong>, and are cleared from memory immediately after submission.</li>
+        <li><strong>Local Diagnostic Logs:</strong> Compatibility runtime error summaries (capped at 2,000 entries) are kept strictly in local browser storage and are never transmitted automatically. Logs are only exported as a local JSON file when the user explicitly clicks "Export diagnostic logs".</li>
+      </ul>
+
+      <h3>3. Data Transmission &amp; Third-Party Sharing</h3>
+      <ul>
+        <li>Zero analytics, zero tracking, zero ads, and zero external telemetry endpoints.</li>
+        <li>No third-party remote code is fetched or executed. All extension runtime logic is bundled locally inside the extension package.</li>
+      </ul>
+
+      <h3>4. User Controls &amp; Deletion</h3>
+      <p>Users may disable features, clear saved usernames, clear diagnostic logs in the Options/Popup UI at any time, or uninstall the extension to completely remove all locally stored data.</p>
+    </section>
+
+    <footer>
+      © 2026 中一数据中心 · ZYQXCRM兼容助手 (ZYQXCRM Compatibility Helper)
+    </footer>
+  </div>
+</body>
+</html>
